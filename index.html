@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11100e">
+  <title>Barbearia Bolderine | Agendamento</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Georgia, serif;
+      background: #11100e;
+      color: #eee8dc;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      padding: 42px 20px 30px;
+      border-bottom: 1px solid #8e713d;
+    }
+
+    .est {
+      color: #b99a5b;
+      letter-spacing: 5px;
+      font-size: 12px;
+    }
+
+    h1 {
+      color: #d2b477;
+      font-size: clamp(34px, 8vw, 52px);
+      letter-spacing: 3px;
+      margin: 14px 0 8px;
+    }
+
+    .slogan {
+      color: #eee8dc;
+      font-size: 15px;
+      font-style: italic;
+    }
+
+    .intro {
+      text-align: center;
+      padding: 45px 20px 30px;
+    }
+
+    .intro h2 {
+      color: #d2b477;
+      font-size: 27px;
+      margin-bottom: 14px;
+    }
+
+    .intro p {
+      color: #c5bba9;
+      line-height: 1.7;
+      max-width: 520px;
+      margin: auto;
+    }
+
+    .section {
+      max-width: 650px;
+      margin: 0 auto;
+      padding: 25px 22px;
+    }
+
+    .section h2 {
+      color: #d2b477;
+      text-align: center;
+      font-size: 23px;
+      margin-bottom: 22px;
+    }
+
+    .service {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      padding: 15px 5px;
+      border-bottom: 1px solid #39342b;
+      font-size: 17px;
+    }
+
+    .price {
+      color: #d2b477;
+      white-space: nowrap;
+    }
+
+    .hours {
+      text-align: center;
+      line-height: 2;
+      color: #c5bba9;
+    }
+
+    .notice {
+      border: 1px solid #8e713d;
+      border-radius: 10px;
+      padding: 22px;
+      text-align: center;
+      margin: 25px 0;
+      background: #1b1915;
+    }
+
+    .notice h3 {
+      color: #d2b477;
+      margin-bottom: 12px;
+      font-size: 20px;
+    }
+
+    .notice p {
+      color: #c5bba9;
+      line-height: 1.6;
+      font-size: 14px;
+    }
+
+    .whatsapp {
+      display: block;
+      max-width: 340px;
+      margin: 22px auto;
+      padding: 16px;
+      text-align: center;
+      text-decoration: none;
+      color: #11100e;
+      background: #c5a568;
+      border-radius: 7px;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    .whatsapp:hover {
+      background: #dfc58e;
+    }
+
+    footer {
+      border-top: 1px solid #8e713d;
+      text-align: center;
+      padding: 25px 15px;
+      color: #a99d88;
+      font-size: 13px;
+      line-height: 2;
+    }
+
+    footer strong {
+      color: #d2b477;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="est">EST. 2016</div>
+    <h1>BOLDERINE</h1>
+    <div class="slogan">Deus é fiel</div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Seja bem-vindo!</h2>
+      <p>
+        Tradição, cuidado e dedicação em cada corte.
+        Estamos preparando nosso novo sistema de
+        agendamento online para melhor atender você.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Nossos serviços</h2>
+
+      <div class="service">
+        <span>Corte Simples</span>
+        <span class="price">R$ 20,00</span>
+      </div>
+
+      <div class="service">
+        <span>Corte Social</span>
+        <span class="price">R$ 30,00</span>
+      </div>
+
+      <div class="service">
+        <span>Degradê</span>
+        <span class="price">R$ 35,00</span>
+      </div>
+
+      <div class="service">
+        <span>Degradê+</span>
+        <span class="price">R$ 40,00</span>
+      </div>
+
+      <div class="service">
+        <span>Barba</span>
+        <span class="price">R$ 30,00</span>
+      </div>
+
+      <div class="service">
+        <span>Sobrancelha</span>
+        <span class="price">R$ 5,00</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Funcionamento</h2>
+      <div class="hours">
+        Terça a sexta-feira<br>
+        08h às 12h | 14h às 18h<br><br>
+
+        Sábado<br>
+        08h às 12h | 14h às 17h<br><br>
+
+        Domingo e segunda-feira<br>
+        Fechado
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="notice">
+        <h3>Agendamento online em breve!</h3>
+        <p>
+          Estamos preparando uma nova experiência
+          para você escolher seus serviços e solicitar
+          seu horário com facilidade.
+        </p>
+      </div>
+
+      <a class="whatsapp"
+         href="https://wa.me/5512991438465?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20um%20hor%C3%A1rio."
+         target="_blank"
+         rel="noopener">
+        Falar pelo WhatsApp
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <strong>BARBEARIA BOLDERINE</strong><br>
+    EST. 2016 · Deus é fiel<br>
+    © 2026 — Todos os direitos reservados
+  </footer>
+
+</body>
+</html>
